@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tns="http://tempuri.org/" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" name="GameSessionService" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://webstrarportal-env.eba-uzcvm8rb.us-west-2.elasticbeanstalk.com/sites/website9/Page3/GameSessionService.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://webstrarportal-env.eba-uzcvm8rb.us-west-2.elasticbeanstalk.com/sites/website9/Page3/GameSessionService.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://webstrarportal-env.eba-uzcvm8rb.us-west-2.elasticbeanstalk.com/sites/website9/Page3/GameSessionService.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/GameSessionService" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IGameSessionService_RegisterPlayer_InputMessage">
+    <wsdl:part name="parameters" element="tns:RegisterPlayer" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_RegisterPlayer_OutputMessage">
+    <wsdl:part name="parameters" element="tns:RegisterPlayerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_CreateLobby_InputMessage">
+    <wsdl:part name="parameters" element="tns:CreateLobby" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_CreateLobby_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CreateLobbyResponse" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_JoinLobby_InputMessage">
+    <wsdl:part name="parameters" element="tns:JoinLobby" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_JoinLobby_OutputMessage">
+    <wsdl:part name="parameters" element="tns:JoinLobbyResponse" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_LeaveLobby_InputMessage">
+    <wsdl:part name="parameters" element="tns:LeaveLobby" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_LeaveLobby_OutputMessage">
+    <wsdl:part name="parameters" element="tns:LeaveLobbyResponse" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_GetAllLobbies_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllLobbies" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_GetAllLobbies_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllLobbiesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_GetPlayerStatus_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPlayerStatus" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_GetPlayerStatus_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPlayerStatusResponse" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_GetPlayer_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPlayer" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_GetPlayer_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPlayerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_GetLobby_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetLobby" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_GetLobby_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetLobbyResponse" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_GetNumPlayers_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetNumPlayers" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_GetNumPlayers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetNumPlayersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_GetNumLobbies_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetNumLobbies" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_GetNumLobbies_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetNumLobbiesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_GetAllLobbies_v2_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllLobbies_v2" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_GetAllLobbies_v2_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllLobbies_v2Response" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_GetAllPlayers_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllPlayers" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_GetAllPlayers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllPlayersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_QuickJoin_InputMessage">
+    <wsdl:part name="parameters" element="tns:QuickJoin" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_QuickJoin_OutputMessage">
+    <wsdl:part name="parameters" element="tns:QuickJoinResponse" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_DeleteAll_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteAll" />
+  </wsdl:message>
+  <wsdl:message name="IGameSessionService_DeleteAll_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteAllResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IGameSessionService">
+    <wsdl:operation name="RegisterPlayer">
+      <wsdl:input wsaw:Action="http://tempuri.org/IGameSessionService/RegisterPlayer" message="tns:IGameSessionService_RegisterPlayer_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IGameSessionService/RegisterPlayerResponse" message="tns:IGameSessionService_RegisterPlayer_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CreateLobby">
+      <wsdl:input wsaw:Action="http://tempuri.org/IGameSessionService/CreateLobby" message="tns:IGameSessionService_CreateLobby_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IGameSessionService/CreateLobbyResponse" message="tns:IGameSessionService_CreateLobby_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="JoinLobby">
+      <wsdl:input wsaw:Action="http://tempuri.org/IGameSessionService/JoinLobby" message="tns:IGameSessionService_JoinLobby_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IGameSessionService/JoinLobbyResponse" message="tns:IGameSessionService_JoinLobby_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="LeaveLobby">
+      <wsdl:input wsaw:Action="http://tempuri.org/IGameSessionService/LeaveLobby" message="tns:IGameSessionService_LeaveLobby_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IGameSessionService/LeaveLobbyResponse" message="tns:IGameSessionService_LeaveLobby_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllLobbies">
+      <wsdl:input wsaw:Action="http://tempuri.org/IGameSessionService/GetAllLobbies" message="tns:IGameSessionService_GetAllLobbies_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IGameSessionService/GetAllLobbiesResponse" message="tns:IGameSessionService_GetAllLobbies_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPlayerStatus">
+      <wsdl:input wsaw:Action="http://tempuri.org/IGameSessionService/GetPlayerStatus" message="tns:IGameSessionService_GetPlayerStatus_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IGameSessionService/GetPlayerStatusResponse" message="tns:IGameSessionService_GetPlayerStatus_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPlayer">
+      <wsdl:input wsaw:Action="http://tempuri.org/IGameSessionService/GetPlayer" message="tns:IGameSessionService_GetPlayer_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IGameSessionService/GetPlayerResponse" message="tns:IGameSessionService_GetPlayer_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLobby">
+      <wsdl:input wsaw:Action="http://tempuri.org/IGameSessionService/GetLobby" message="tns:IGameSessionService_GetLobby_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IGameSessionService/GetLobbyResponse" message="tns:IGameSessionService_GetLobby_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetNumPlayers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IGameSessionService/GetNumPlayers" message="tns:IGameSessionService_GetNumPlayers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IGameSessionService/GetNumPlayersResponse" message="tns:IGameSessionService_GetNumPlayers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetNumLobbies">
+      <wsdl:input wsaw:Action="http://tempuri.org/IGameSessionService/GetNumLobbies" message="tns:IGameSessionService_GetNumLobbies_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IGameSessionService/GetNumLobbiesResponse" message="tns:IGameSessionService_GetNumLobbies_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllLobbies_v2">
+      <wsdl:input wsaw:Action="http://tempuri.org/IGameSessionService/GetAllLobbies_v2" message="tns:IGameSessionService_GetAllLobbies_v2_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IGameSessionService/GetAllLobbies_v2Response" message="tns:IGameSessionService_GetAllLobbies_v2_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllPlayers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IGameSessionService/GetAllPlayers" message="tns:IGameSessionService_GetAllPlayers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IGameSessionService/GetAllPlayersResponse" message="tns:IGameSessionService_GetAllPlayers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="QuickJoin">
+      <wsdl:input wsaw:Action="http://tempuri.org/IGameSessionService/QuickJoin" message="tns:IGameSessionService_QuickJoin_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IGameSessionService/QuickJoinResponse" message="tns:IGameSessionService_QuickJoin_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteAll">
+      <wsdl:input wsaw:Action="http://tempuri.org/IGameSessionService/DeleteAll" message="tns:IGameSessionService_DeleteAll_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IGameSessionService/DeleteAllResponse" message="tns:IGameSessionService_DeleteAll_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IGameSessionService" type="tns:IGameSessionService">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="RegisterPlayer">
+      <soap:operation soapAction="http://tempuri.org/IGameSessionService/RegisterPlayer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreateLobby">
+      <soap:operation soapAction="http://tempuri.org/IGameSessionService/CreateLobby" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="JoinLobby">
+      <soap:operation soapAction="http://tempuri.org/IGameSessionService/JoinLobby" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="LeaveLobby">
+      <soap:operation soapAction="http://tempuri.org/IGameSessionService/LeaveLobby" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllLobbies">
+      <soap:operation soapAction="http://tempuri.org/IGameSessionService/GetAllLobbies" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPlayerStatus">
+      <soap:operation soapAction="http://tempuri.org/IGameSessionService/GetPlayerStatus" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPlayer">
+      <soap:operation soapAction="http://tempuri.org/IGameSessionService/GetPlayer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLobby">
+      <soap:operation soapAction="http://tempuri.org/IGameSessionService/GetLobby" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetNumPlayers">
+      <soap:operation soapAction="http://tempuri.org/IGameSessionService/GetNumPlayers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetNumLobbies">
+      <soap:operation soapAction="http://tempuri.org/IGameSessionService/GetNumLobbies" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllLobbies_v2">
+      <soap:operation soapAction="http://tempuri.org/IGameSessionService/GetAllLobbies_v2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllPlayers">
+      <soap:operation soapAction="http://tempuri.org/IGameSessionService/GetAllPlayers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QuickJoin">
+      <soap:operation soapAction="http://tempuri.org/IGameSessionService/QuickJoin" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteAll">
+      <soap:operation soapAction="http://tempuri.org/IGameSessionService/DeleteAll" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="GameSessionService">
+    <wsdl:port name="BasicHttpBinding_IGameSessionService" binding="tns:BasicHttpBinding_IGameSessionService">
+      <soap:address location="http://webstrarportal-env.eba-uzcvm8rb.us-west-2.elasticbeanstalk.com/sites/website9/Page3/GameSessionService.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

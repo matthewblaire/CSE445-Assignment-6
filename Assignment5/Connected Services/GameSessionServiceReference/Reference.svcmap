@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="ba0d61fe-65bf-46c9-9db5-048acd83634f" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://webstrarportal-env.eba-uzcvm8rb.us-west-2.elasticbeanstalk.com/sites/website9/Page3/GameSessionService.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="GameSessionService1.disco" MetadataType="Disco" ID="9004e04e-5e64-4c40-8f02-abde64414147" SourceId="1" SourceUrl="http://webstrarportal-env.eba-uzcvm8rb.us-west-2.elasticbeanstalk.com/sites/website9/Page3/GameSessionService.svc?disco" />
+    <MetadataFile FileName="GameSessionService3.xsd" MetadataType="Schema" ID="e8ae6ca0-ce8c-4c47-ab02-50d64d05853d" SourceId="1" SourceUrl="http://webstrarportal-env.eba-uzcvm8rb.us-west-2.elasticbeanstalk.com/sites/website9/Page3/GameSessionService.svc?xsd=xsd2" />
+    <MetadataFile FileName="GameSessionService1.wsdl" MetadataType="Wsdl" ID="351b27fe-eb61-4561-b232-a7fd59cfbb8d" SourceId="1" SourceUrl="http://webstrarportal-env.eba-uzcvm8rb.us-west-2.elasticbeanstalk.com/sites/website9/Page3/GameSessionService.svc?wsdl" />
+    <MetadataFile FileName="GameSessionService31.xsd" MetadataType="Schema" ID="eef27af3-6f60-4844-9660-95daf5bc1efe" SourceId="1" SourceUrl="http://webstrarportal-env.eba-uzcvm8rb.us-west-2.elasticbeanstalk.com/sites/website9/Page3/GameSessionService.svc?xsd=xsd1" />
+    <MetadataFile FileName="GameSessionService32.xsd" MetadataType="Schema" ID="6d3b2e7d-57f2-4497-a4ba-1b60dc9fcd76" SourceId="1" SourceUrl="http://webstrarportal-env.eba-uzcvm8rb.us-west-2.elasticbeanstalk.com/sites/website9/Page3/GameSessionService.svc?xsd=xsd0" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

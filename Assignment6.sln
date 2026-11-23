@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assignment5", "Assignment5\Assignment5.csproj", "{DD280954-B4E1-4269-9632-87C9CDD80423}"
+	ProjectSection(ProjectDependencies) = postProject
+		{061C17B5-B831-4F62-A5F2-F35B53FC5569} = {061C17B5-B831-4F62-A5F2-F35B53FC5569}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GameSessionService", "GameSessionService\GameSessionService.csproj", "{061C17B5-B831-4F62-A5F2-F35B53FC5569}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DD280954-B4E1-4269-9632-87C9CDD80423}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD280954-B4E1-4269-9632-87C9CDD80423}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD280954-B4E1-4269-9632-87C9CDD80423}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD280954-B4E1-4269-9632-87C9CDD80423}.Release|Any CPU.Build.0 = Release|Any CPU
+		{061C17B5-B831-4F62-A5F2-F35B53FC5569}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{061C17B5-B831-4F62-A5F2-F35B53FC5569}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{061C17B5-B831-4F62-A5F2-F35B53FC5569}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{061C17B5-B831-4F62-A5F2-F35B53FC5569}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {79040DD4-37E4-41D4-996E-983117AC5148}
+	EndGlobalSection
+EndGlobal
