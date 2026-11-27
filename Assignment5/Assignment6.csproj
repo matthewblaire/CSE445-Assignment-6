@@ -44,6 +44,9 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="Hasher">
+      <HintPath>..\..\..\..\source\repos\Hasher\Hasher\bin\Debug\Hasher.dll</HintPath>
+    </Reference>
     <Reference Include="Microsoft.CSharp" />
     <Reference Include="System.ComponentModel.DataAnnotations" />
     <Reference Include="System" />
@@ -109,6 +112,7 @@
       <DependentUpon>Reference.svcmap</DependentUpon>
     </Content>
     <None Include="Connected Services\GameSessionServiceReference\GameSessionService1.disco" />
+    <Content Include="Images\blank-profile-400x400.png" />
     <Content Include="LobbyDisplay.ascx" />
     <None Include="Connected Services\GameSessionServiceReference\configuration91.svcinfo" />
     <None Include="Connected Services\GameSessionServiceReference\configuration.svcinfo" />
@@ -148,6 +152,7 @@
     <Content Include="favicon.ico" />
     <Content Include="Global.asax" />
     <Content Include="Member.aspx" />
+    <Content Include="PlayerProfileService.svc" />
     <Content Include="Scripts\bootstrap.bundle.js" />
     <Content Include="Scripts\bootstrap.bundle.min.js" />
     <Content Include="Scripts\bootstrap.esm.js" />
@@ -240,12 +245,16 @@
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>
+    <Compile Include="IPlayerProfileService.cs" />
     <Compile Include="Member.aspx.cs">
       <DependentUpon>Member.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Member.aspx.designer.cs">
       <DependentUpon>Member.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PlayerProfileService.svc.cs">
+      <DependentUpon>PlayerProfileService.svc</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Staff.aspx.cs">
