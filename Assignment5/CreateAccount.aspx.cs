@@ -53,7 +53,12 @@ namespace Assignment5
                 // Captcha response is incorrect
                 lblError.Text = "Captcha response is incorrect. Please try again.";
                 return;
+            } else
+            {
+                // Captcha response is correct
+                Session.Remove("CaptchaAnswer");
             }
+
 
 
                 // first check if this is a staff account 
