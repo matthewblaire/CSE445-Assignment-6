@@ -16,15 +16,15 @@
   </Member>
   <Member>
     <PlayerId>b47c840e-580d-4529-825e-c1b51d4cd776</PlayerId>
-    <FirstName />
-    <LastName />
+    <FirstName></FirstName>
+    <LastName></LastName>
     <Username>member</Username>
     <PasswordHash>e31ab643c44f7a0ec824b59d1194d60dac334200d845e61d2d289daa0f087ea4</PasswordHash>
     <Email>member@member.com</Email>
-    <AvatarUrl />
+    <AvatarUrl></AvatarUrl>
     <FavoriteGames></FavoriteGames>
     <RegisterDate>2026-11-28 05:43:08</RegisterDate>
-    <Bio />
+    <Bio></Bio>
     <Role>Member</Role>
     <Status>Active</Status>
   </Member>

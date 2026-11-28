@@ -1,7 +1,10 @@
 ﻿using Assignment6;
 using Hasher;
+using Microsoft.Ajax.Utilities;
 using System;
 using System.Collections.Generic;
+using System.Drawing;
+using System.IO;
 using System.Linq;
 using System.Web;
 using System.Web.Security;
@@ -19,6 +22,8 @@ namespace Assignment5
             {
                 Response.Redirect("~/Default.aspx");
             }
+
+            
         }
   
         // Create a player account on the player profile service with the entered information
@@ -29,6 +34,7 @@ namespace Assignment5
             string username = txtUsername.Text.Trim();
             string password = txtPassword.Text.Trim();
             string email = txtEmail.Text.Trim();
+            string captchaResponse = txtCaptcha.Text.Trim();
 
             if (username.Length == 0 || password.Length == 0 || email.Length == 0)
             {
@@ -36,8 +42,22 @@ namespace Assignment5
                 return;
             }
 
-            // first check if this is a staff account 
-            string storedHash = XMLStaffRepository.GetPasswordHashForUsername(username);
+            if (captchaResponse.IsNullOrWhiteSpace())
+            {
+                lblError.Text = "Captcha response cannot be empty.";
+                return;
+            }
+
+            if (captchaResponse != Session["CaptchaAnswer"] as string)
+            {
+                // Captcha response is incorrect
+                lblError.Text = "Captcha response is incorrect. Please try again.";
+                return;
+            }
+
+
+                // first check if this is a staff account 
+                string storedHash = XMLStaffRepository.GetPasswordHashForUsername(username);
 
             if (storedHash != null)
             {
@@ -82,5 +102,7 @@ namespace Assignment5
 
             }
         }
+
+        
     }
 }

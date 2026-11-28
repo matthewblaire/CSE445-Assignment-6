@@ -8,7 +8,7 @@
 </head>
 <body>
     <form id="createAccount" runat="server">
-        <h2>Login</h2>
+        <h2>Create Account</h2>
         <p>Username</p>
         <p>
             <asp:TextBox ID="txtUsername" runat="server" ></asp:TextBox>
@@ -21,7 +21,10 @@
         <p>
             <asp:TextBox ID="txtPassword" runat="server" TextMode="Password" ></asp:TextBox>
         </p>
-
+        <p>Captcha</p>
+            <asp:Image ID="imgCaptcha" runat="server" ImageUrl="~/imageVerifier.aspx" />
+        <p></p>
+            <asp:TextBox ID="txtCaptcha" runat="server"></asp:TextBox>
         <p>
             <asp:Label ID="lblError" runat="server" Text="" ForeColor="#FF0066"></asp:Label>
         </p>
