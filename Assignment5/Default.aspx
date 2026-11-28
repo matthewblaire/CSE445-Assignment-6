@@ -13,17 +13,27 @@
 
         <div>
             
-            <asp:Label ID="lblTop" runat="server" Font-Names="Arial" Text="Gaming Portal - Matchmaking" Font-Size="XX-Large"></asp:Label>
+            <asp:Label ID="lblTop" runat="server" Font-Names="Arial" Text="Gaming Portal" Font-Size="XX-Large"></asp:Label>
             <br />
             <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/Member.aspx">Member Page</asp:HyperLink>
 &nbsp;
             <asp:HyperLink ID="HyperLink2" runat="server" NavigateUrl="~/Staff.aspx">Staff Page</asp:HyperLink>
             <br />
-            Gaming portal allows players to find existing game lobbies fast using the Quick Join button. Quick Join is a proof of concept for matchmaking that can be further expanded.
+            Gaming Portal allows users to create a player/member account with their personal information. Once a user has an account, they can use it to create or join
+            game lobbies on the member page. They can also edit their account information on the same page.
             <br />
-            Use the user control below to test the lobby and matchmaking service.<br />
+            Staff can manage user accounts on the Staff page.
+            <br /><br />
+            Click on the link to the member page and create an account to try it out.<br />
             <br />
             <asp:Table ID="Table1" runat="server" CellPadding="5" GridLines="Both">
+                <asp:TableRow>
+                    <asp:TableHeaderCell Wrap="True" ColSpan="4">Application and Components Summary Table</asp:TableHeaderCell>
+   
+                </asp:TableRow>
+                <asp:TableRow>
+                    <asp:TableHeaderCell Wrap="True" ColSpan="4">Percentage of overall contribution: Matthew Blaire: 33%, Nick Ayers: 33%, Rob Breier: 33%</asp:TableHeaderCell>
+                </asp:TableRow>
                 <asp:TableRow>
                     <asp:TableHeaderCell>Provider</asp:TableHeaderCell>
                     <asp:TableHeaderCell>Component</asp:TableHeaderCell>
