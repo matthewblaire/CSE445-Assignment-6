@@ -15,9 +15,9 @@
             
             <asp:Label ID="lblTop" runat="server" Font-Names="Arial" Text="Gaming Portal - Matchmaking" Font-Size="XX-Large"></asp:Label>
             <br />
-            <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/Member.aspx">Member Page</asp:HyperLink>
+            <asp:LinkButton ID="LinkButton1" runat="server" NavigateUrl="~/Member.aspx">Member Page</asp:LinkButton>
 &nbsp;
-            <asp:HyperLink ID="HyperLink2" runat="server" NavigateUrl="~/Staff.aspx">Staff Page</asp:HyperLink>
+             <asp:LinkButton ID="LinkButton2" runat="server" NavigateUrl="~/Staff.aspx">Staff Page</asp:LinkButton>
             <br />
             Gaming portal allows players to find existing game lobbies fast using the Quick Join button. Quick Join is a proof of concept for matchmaking that can be further expanded.
             <br />
@@ -33,8 +33,8 @@
                 <asp:TableRow>
                     <asp:TableCell>Matthew Blaire</asp:TableCell>
                     <asp:TableCell>LobbyDisplay.ascx</asp:TableCell>
-                    <asp:TableCell>Reusable data display user control. Displays lobby occupancy.</asp:TableCell>
-                    <asp:TableCell><asp:HyperLink ID="HyperLink4" runat="server" NavigateUrl="~/Default.aspx">TryIt</asp:HyperLink></asp:TableCell>
+                    <asp:TableCell>Reusable data display user control. Displays lobby occupancy and exposes both user and testing functions.</asp:TableCell>
+                    <asp:TableCell><asp:HyperLink ID="HyperLink4" runat="server" NavigateUrl="~/Member.aspx">TryIt (Member page, Lobbies section)</asp:HyperLink></asp:TableCell>
                 </asp:TableRow>
                 <asp:TableRow>
                     <asp:TableCell>Matthew Blaire</asp:TableCell>
@@ -78,16 +78,48 @@
                     <asp:TableCell>Application_Start event handler which can optionally clear and/or bootstrap active lobbies and players using GameSessionService. To test this, create some lobbies then restart the web app to see it automatically clear and bootstrap the GamingSessionService.</asp:TableCell>
                     <asp:TableCell><asp:HyperLink ID="HyperLink5" runat="server" NavigateUrl="~/Default.aspx">TryIt</asp:HyperLink></asp:TableCell>
                 </asp:TableRow>
+                <asp:TableRow>
+                    <asp:TableCell>Matthew Blaire</asp:TableCell>
+                    <asp:TableCell>Forms Authentication</asp:TableCell>
+                    <asp:TableCell>Authenticate Member / Staff accounts using Forms Authentication. Automatically redirect
+                        unauthenticated users to Login.aspx and restricts Member.aspx and Staff.aspx to their corresponding account types.
+                    </asp:TableCell>
+                    <asp:TableCell>
+                        <asp:HyperLink ID="HyperLink6" runat="server" NavigateUrl="~/Login.aspx">TryIt (Login.aspx)</asp:HyperLink>
+                        <p></p>
+                        <asp:HyperLink ID="HyperLink7" runat="server" NavigateUrl="~/CreateAccount.aspx">TryIt (CreateAccount.aspx)</asp:HyperLink>
+                        <p></p>
+                        <asp:HyperLink ID="HyperLink8" runat="server" NavigateUrl="~/Member.aspx">TryIt (Member.aspx)</asp:HyperLink>
+                        <p></p>
+                        <asp:HyperLink ID="HyperLink9" runat="server" NavigateUrl="~/Staff.aspx">TryIt (Staff.aspx)</asp:HyperLink>
+                    </asp:TableCell>
+                </asp:TableRow>
+                <asp:TableRow>
+                    <asp:TableCell>Matthew Blaire</asp:TableCell>
+                    <asp:TableCell>XMLStaffRepository.cs</asp:TableCell>
+                    <asp:TableCell>Reads staff credentials from Staff.xml for login, and identifies staff usernames for authorization purposes.</asp:TableCell>
+                    <asp:TableCell><asp:HyperLink ID="HyperLink10" runat="server" NavigateUrl="~/Login.aspx">Login.aspx <p></p> Log in as TA / Cse445!</asp:HyperLink></asp:TableCell>
+                </asp:TableRow>
+                <asp:TableRow>
+                    <asp:TableCell>Matthew Blaire</asp:TableCell>
+                    <asp:TableCell>Session State (Lobby & Matchmaking)</asp:TableCell>
+                    <asp:TableCell>Stores authenticated User's matchmaking player Id and corresponding profile for per-session identity.</asp:TableCell>
+                    <asp:TableCell><asp:HyperLink ID="HyperLink11" runat="server" NavigateUrl="~/Member.aspx">Member.aspx, Lobbies view</asp:HyperLink> <p>Use the test controls such as quick join and create pre-filled lobby.</p></asp:TableCell>
+                </asp:TableRow>
             </asp:Table>
             <br />
             <br />
-            <uc:LobbyDisplay runat="server"></uc:LobbyDisplay>
         </div>
         <p>
             &nbsp;</p>
-
+            
                     Expanded
-            Lobby Manager testing (from assignment 3)<br />
+            Lobby Manager testing (from assignment 3 and 5)<br />
+        <asp:Button ID="btnTest1" runat="server" Text="Create a test lobby with 3/4 players" OnClick="btnTest1_Click" />
+<asp:Button ID="btnTest4" runat="server" Text="Create a new test player and make them quick join" OnClick="btnTest4_Click"/>
+<asp:Button ID="btnTest5" runat="server" Text="Delete All Lobbies and Players" OnClick="btnTest5_Click" />
+            <br />
+        <asp:Label ID="lblTestFeedback" runat="server" Text=""></asp:Label>
             <br />
 &nbsp;&nbsp;&nbsp; Register player<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Registers a player and returns their player ID.<br />

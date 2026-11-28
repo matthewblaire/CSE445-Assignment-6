@@ -462,5 +462,16 @@ namespace Assignment6
         {
             return playerRepo.DeleteByUsername(username);
         }
+
+        /// <summary>
+        /// Function to get player profile from repository by username
+        /// </summary>
+        /// <param name="username"></param>
+        /// <returns></returns>
+        public PlayerProfile GetPlayerProfileByUsername(string username)
+        {
+            Player player = playerRepo.GetByUsername(username);
+            return player == null ? null : new PlayerProfile(player);
+        }
     }
 }

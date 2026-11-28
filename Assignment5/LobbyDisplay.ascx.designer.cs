@@ -42,24 +42,6 @@ namespace Assignment5
         protected global::System.Web.UI.WebControls.Label lblTestFeedback;
 
         /// <summary>
-        /// btnTest1 control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.Button btnTest1;
-
-        /// <summary>
-        /// btnTest2 control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.Button btnTest2;
-
-        /// <summary>
         /// btnTest3 control.
         /// </summary>
         /// <remarks>
@@ -69,22 +51,22 @@ namespace Assignment5
         protected global::System.Web.UI.WebControls.Button btnTest3;
 
         /// <summary>
-        /// btnTest4 control.
+        /// btnRefresh control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Button btnTest4;
+        protected global::System.Web.UI.WebControls.Button btnRefresh;
 
         /// <summary>
-        /// btnTest5 control.
+        /// btnLeave control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Button btnTest5;
+        protected global::System.Web.UI.WebControls.Button btnLeave;
 
         /// <summary>
         /// mvLobby control.

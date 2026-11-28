@@ -1,5 +1,5 @@
 ﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Member.aspx.cs" Inherits="Assignment5.Member" %>
-
+<%@ Register Src="~/LobbyDisplay.ascx" TagPrefix="uc" TagName="LobbyDisplay" %>
 <!DOCTYPE html>
 
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -164,7 +164,8 @@
                     <!-- Lobbies View -->
                     <asp:View ID="View_Lobbies" runat="server">
                         <div class="Lobbies">
-
+                            <!-- Matthew Blaire: Lobby Display -->
+                            <uc:LobbyDisplay runat="server"></uc:LobbyDisplay>
                         </div>
                     </asp:View>
 

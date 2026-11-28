@@ -18,6 +18,9 @@ namespace Assignment6
         PlayerProfile GetPlayerProfile(string playerId);
 
         [OperationContract]
+        PlayerProfile GetPlayerProfileByUsername(string username);
+
+        [OperationContract]
         PlayerProfile UpdatePlayerProfile(UpdatePlayerProfileRequest request);
 
         [OperationContract]

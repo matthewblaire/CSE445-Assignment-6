@@ -1,4 +1,5 @@
 ﻿using Assignment5.GameSessionServiceReference;
+using Hasher;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -15,8 +16,8 @@ namespace Assignment5
 
         class GamingPortalAppSettings
         {
-            public static bool deleteAllOnAppStart = true;
-            public static bool bootstrapOnAppStart = true;
+            public static bool deleteAllOnAppStart = false;
+            public static bool bootstrapOnAppStart = false;
         }
 
         void Application_Start(object sender, EventArgs e)
@@ -25,8 +26,6 @@ namespace Assignment5
             BundleConfig.RegisterBundles(BundleTable.Bundles);
             GameSessionServiceClient client = new GameSessionServiceClient();
 
-       
-            
 
             // Proof of concept showing that the web app can use the service to fit its needs. 
             if (GamingPortalAppSettings.deleteAllOnAppStart)
@@ -54,7 +53,6 @@ namespace Assignment5
                     }
                 }
             }
-
             client.Close();
              
         }

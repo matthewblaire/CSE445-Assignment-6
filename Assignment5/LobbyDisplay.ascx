@@ -1,20 +1,15 @@
 ﻿<%@ Control Language="C#" AutoEventWireup="true" CodeBehind="LobbyDisplay.ascx.cs" Inherits="Assignment5.LobbyDisplay" %>
-
+<!-- Matthew Blaire: reusable lobby user control -->
 
 <asp:Panel ID="Panel1" runat="server" BorderStyle="Solid">
 
-    <asp:Label ID="Label1" runat="server" Text="Lobby Display (User Control) and Tester Controls" Font-Size="XX-Large"></asp:Label>
+    <asp:Label ID="Label1" runat="server" Text="Lobbies & Matchmaking" Font-Size="XX-Large"></asp:Label>
 <br />
-<asp:Label ID="lblTestFeedback" runat="server" Text="To join a lobby, give yourself a player identity then click quick join."></asp:Label>
+<asp:Label ID="lblTestFeedback" runat="server" Text="To join the first existing lobby with available space or create a new lobby if none are available, press Quick Join"></asp:Label>
 <br />
-<asp:Button ID="btnTest1" runat="server" Text="Create a test lobby with 3/4 players" OnClick="btnTest1_Click" />
-<asp:Button ID="btnTest2" runat="server" Text="Give yourself a new player identity" OnClick="btnTest2_Click" />
-<asp:Button ID="btnTest3" runat="server" Text="Quick Join (Join the first existing lobby with available space, creating a new lobby if none available)" OnClick="btnTest3_Click" />
-<asp:Button ID="btnTest4" runat="server" Text="Create a new test player and make them quick join" OnClick="btnTest4_Click"/>
-
-
-<br />
-<asp:Button ID="btnTest5" runat="server" Text="Delete All Lobbies and Players" OnClick="btnTest5_Click" />
+<asp:Button ID="btnTest3" runat="server" Text="Quick Join" OnClick="btnTest3_Click" />
+    &nbsp;<asp:Button ID="btnRefresh" runat="server" Text="Refresh" OnClick="btnRefresh_Click" />
+    &nbsp;<asp:Button ID="btnLeave" runat="server" Text="Leave" OnClick="btnLeave_Click"  />
 
 
 <br />

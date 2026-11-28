@@ -104,5 +104,63 @@ namespace Assignment5
             lblPlayerStatus.Text = client.GetPlayerStatus(int.Parse(txtGetPlayerStatus.Text));
             client.Close();
         }
+
+        protected void btnTest1_Click(object sender, EventArgs e)
+        {
+            // create a lobby with 3 players in it
+            GameSessionServiceClient client = new GameSessionServiceClient();
+
+            int numPlayers, numLobbies, p1, p2, p3;
+            numPlayers = client.GetNumPlayers();
+            numLobbies = client.GetNumLobbies();
+            numPlayers++;
+            numLobbies++;
+            p1 = client.RegisterPlayer("Test Player " + numPlayers);
+            numPlayers++;
+            p2 = client.RegisterPlayer("Test Player " + numPlayers);
+            numPlayers++;
+            p3 = client.RegisterPlayer("Test Player " + numPlayers);
+
+            int l = client.CreateLobby(p1, "Test Lobby " + numLobbies);
+            client.JoinLobby(p2, l);
+            client.JoinLobby(p3, l);
+
+            Lobby testLobby = client.GetLobby(l);
+            lblTestFeedback.Text = "Lobby created: " + testLobby.name;
+
+            client.Close();
+        }
+
+        protected void btnTest4_Click(object sender, EventArgs e)
+        {
+            // test player quick join
+            GameSessionServiceClient client = new GameSessionServiceClient();
+
+
+            int numPlayers = client.GetNumPlayers();
+            numPlayers++;
+            string name = "Test Player " + numPlayers;
+            int pId = client.RegisterPlayer(name);
+
+            lblTestFeedback.Text = name + " was created with ID " + pId + ".";
+
+            client.QuickJoin(pId);
+
+
+            client.Close();
+        }
+
+        protected void btnTest5_Click(object sender, EventArgs e)
+        {
+            GameSessionServiceClient client = new GameSessionServiceClient();
+            client.DeleteAll();
+            Session.Remove("MatchmakingId");
+            Session.Remove("MatchmakingProfileId");
+            Session.Remove("CurrentLobbyId");
+
+            client.Close();
+            lblTestFeedback.Text = "All lobbies and players in game session service deleted";
+
+        }
     }
 }
