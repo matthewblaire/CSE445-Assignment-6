@@ -105,6 +105,7 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="About.aspx" />
+    <Content Include="App_Data\Member.xml" />
     <Content Include="App_Data\Staff.xml" />
     <Content Include="Connected Services\GameSessionServiceReference\Assignment5.GameSessionServiceReference.Lobby.datasource">
       <DependentUpon>Reference.svcmap</DependentUpon>
@@ -153,6 +154,7 @@
     <Content Include="favicon.ico" />
     <Content Include="Global.asax" />
     <Content Include="CreateAccount.aspx" />
+    <Content Include="LobbyMatchmakingTryIt.aspx" />
     <Content Include="Login.aspx" />
     <Content Include="Member.aspx" />
     <Content Include="PlayerProfileService.svc" />
@@ -255,6 +257,13 @@
     </Compile>
     <Compile Include="CreateAccount.aspx.designer.cs">
       <DependentUpon>CreateAccount.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LobbyMatchmakingTryIt.aspx.cs">
+      <DependentUpon>LobbyMatchmakingTryIt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LobbyMatchmakingTryIt.aspx.designer.cs">
+      <DependentUpon>LobbyMatchmakingTryIt.aspx</DependentUpon>
     </Compile>
     <Compile Include="Login.aspx.cs">
       <DependentUpon>Login.aspx</DependentUpon>
