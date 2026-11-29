@@ -141,6 +141,7 @@
     <None Include="Connected Services\AchievementServiceReference\AchievementService.wsdl" />
     <None Include="Connected Services\GameSessionServiceReference\GameSessionService1.disco" />
     <Content Include="Images\blank-profile-400x400.png" />
+    <Content Include="imageVerifier.aspx" />
     <Content Include="LobbyDisplay.ascx" />
     <None Include="Connected Services\GameSessionServiceReference\configuration91.svcinfo" />
     <None Include="Connected Services\GameSessionServiceReference\configuration.svcinfo" />
@@ -286,6 +287,13 @@
     </Compile>
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="imageVerifier.aspx.cs">
+      <DependentUpon>imageVerifier.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="imageVerifier.aspx.designer.cs">
+      <DependentUpon>imageVerifier.aspx</DependentUpon>
     </Compile>
     <Compile Include="IPlayerProfileService.cs" />
     <Compile Include="CreateAccount.aspx.cs">

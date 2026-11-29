@@ -230,11 +230,11 @@
                                 <table>
                                     <tr>
                                         <td>Current Password: </td>
-                                        <td><asp:TextBox ID="TextBox_CurrentPassword" runat="server"></asp:TextBox></td>
+                                        <td><asp:TextBox ID="TextBox_CurrentPassword" runat="server" TextMode="Password"></asp:TextBox></td>
                                     </tr>
                                     <tr>
                                         <td>New Password: </td>
-                                        <td><asp:TextBox ID="TextBox_NewPassword" runat="server"></asp:TextBox></td>
+                                        <td><asp:TextBox ID="TextBox_NewPassword" runat="server" TextMode="Password"></asp:TextBox></td>
                                     </tr>
                                </table>
                                 <table style="width: 100%;">
