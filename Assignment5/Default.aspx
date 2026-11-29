@@ -224,6 +224,68 @@
                         <asp:HyperLink ID="HyperLink_Create" runat="server" NavigateUrl="~/CreateAccount.aspx">CreateAccount.aspx</asp:HyperLink>
                     </asp:TableCell>
                 </asp:TableRow>
+                <asp:TableRow>
+                    <asp:TableCell>Robert Breier</asp:TableCell>
+                    <asp:TableCell>Achievement Service (AchievementService.asmx)</asp:TableCell>
+                    <asp:TableCell>
+                        XML-based achievement management service. Supports retrieving all achievements,
+                        retrieving a player's earned achievements, creating achievements, awarding
+                        achievements to players, and deleting achievements that have not yet been awarded to players.
+                        Stores achievement definitions and player achievement records in separate XML files (Achievements.xml
+                        and PlayerAchievements.xml respectively)
+                    </asp:TableCell>
+                    <asp:TableCell>
+                        <asp:HyperLink ID="HyperLink_AchievementService" runat="server"
+                            NavigateUrl="~/AchievementService.asmx">AchievementService.asmx</asp:HyperLink>
+                        <p></p>
+                        <asp:HyperLink ID="HyperLink_AchievementPage" runat="server"
+                            NavigateUrl="~/Staff.aspx">Staff.aspx, Achievement Management</asp:HyperLink>
+                    </asp:TableCell>
+                </asp:TableRow>
+                <asp:TableRow>
+                    <asp:TableCell>Robert Breier</asp:TableCell>
+                    <asp:TableCell>Staff Management (Staff.aspx)</asp:TableCell>
+                    <asp:TableCell>
+                        Staff account and user management interface. Displays registered players and staff members.
+                        Allows staff to delete player accounts and create additional staff accounts.
+                        Validates account information and password confirmation, hashes passwords before storage,
+                        and refreshes the staff list after account creation.
+                    </asp:TableCell>
+                    <asp:TableCell>
+                        <asp:HyperLink ID="HyperLink_StaffManagement" runat="server"
+                            NavigateUrl="~/Staff.aspx">Staff.aspx, User Management</asp:HyperLink>
+                    </asp:TableCell>
+                </asp:TableRow>
+                <asp:TableRow>
+                    <asp:TableCell>Robert Breier</asp:TableCell>
+                    <asp:TableCell>Achievement Management (Staff.aspx)</asp:TableCell>
+                    <asp:TableCell>
+                        Allows staff to view available achievements, create new achievements,
+                        and award achievements to players. Supports achievement deletion when
+                        the achievement has not already been awarded. Displays achievement
+                        descriptions, point values, and player achievement information.
+                    </asp:TableCell>
+                    <asp:TableCell>
+                        <asp:HyperLink ID="HyperLink_AchievementManagement" runat="server"
+                            NavigateUrl="~/Staff.aspx">Staff.aspx, Achievement Management</asp:HyperLink>
+                    </asp:TableCell>
+                </asp:TableRow>
+                <asp:TableRow>
+                    <asp:TableCell>Robert Breier</asp:TableCell>
+                    <asp:TableCell>Member Achievements (Member.aspx)</asp:TableCell>
+                    <asp:TableCell>
+                        Member-facing achievement display. Allows members to view their earned
+                        achievements, including achievement names, descriptions, and points.
+                        Retrieves achievement information through the Achievement Service.
+                    </asp:TableCell>
+                    <asp:TableCell>
+                        <asp:HyperLink ID="HyperLink_MemberAchievements" runat="server"
+                            NavigateUrl="~/Member.aspx">Member.aspx, Member Achievements</asp:HyperLink>
+                        <p></p>
+                        <asp:HyperLink ID="HyperLink_MemberAchievementService" runat="server"
+                            NavigateUrl="~/AchievementService.asmx">AchievementService.asmx</asp:HyperLink>
+                    </asp:TableCell>
+                </asp:TableRow>
             </asp:Table>
             <br />
             <br />
