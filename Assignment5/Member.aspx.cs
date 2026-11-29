@@ -192,5 +192,11 @@ namespace Assignment5
         {
             MultiView_Content.SetActiveView(View_Settings);
         }
+
+        protected void btnLogOut_Click(object sender, EventArgs e)
+        {
+            FormsAuthentication.SignOut();
+            FormsAuthentication.RedirectToLoginPage();
+        }
     }
 }

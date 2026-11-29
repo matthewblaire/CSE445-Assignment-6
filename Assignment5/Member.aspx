@@ -112,6 +112,8 @@
                  <asp:Button ID="Button_Achievements" runat="server" Text="Achievements" CssClass="Nav_Btn" OnClick =" Button_Achievements_Click"/>
                 <br />
                 <asp:Button ID="Button_Settings" runat="server" Text="Settings" CssClass="Nav_Btn" OnClick="Button_Settings_Click"/>
+                <br />
+                <asp:Button ID="btnLogOut" runat="server" Text="Log Out" CssClass="Nav_Btn" OnClick="btnLogOut_Click"/>
             </div>
 
             <!-- Multi-View Content -->

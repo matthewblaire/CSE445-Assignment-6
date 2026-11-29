@@ -111,19 +111,19 @@
     <Content Include="App_Data\PlayerAchievements.xml" />
     <Content Include="App_Data\Staff.xml" />
     <None Include="Connected Services\AchievementServiceReference\AchievementService.disco" />
-    <Content Include="Connected Services\AchievementServiceReference\Assignment5.AchievementServiceReference.AwardAchievementResponse.datasource">
+    <Content Include="Connected Services\AchievementServiceReference\Assignment5.AchievementServiceReference.AddAchievementResponse1.datasource">
       <DependentUpon>Reference.svcmap</DependentUpon>
     </Content>
-    <Content Include="Connected Services\AchievementServiceReference\Assignment5.AchievementServiceReference.GetAllAchievementsResponse.datasource">
+    <Content Include="Connected Services\AchievementServiceReference\Assignment5.AchievementServiceReference.AwardAchievementResponse1.datasource">
       <DependentUpon>Reference.svcmap</DependentUpon>
     </Content>
-    <Content Include="Connected Services\AchievementServiceReference\Assignment5.AchievementServiceReference.GetPlayerAchievementsResponse.datasource">
+    <Content Include="Connected Services\AchievementServiceReference\Assignment5.AchievementServiceReference.DeleteAchievementResponse1.datasource">
       <DependentUpon>Reference.svcmap</DependentUpon>
     </Content>
-    <Content Include="Connected Services\AchievementServiceReference\Assignment5.AchievementServiceReference.AddAchievementResponse.datasource">
+    <Content Include="Connected Services\AchievementServiceReference\Assignment5.AchievementServiceReference.GetAllAchievementsResponse1.datasource">
       <DependentUpon>Reference.svcmap</DependentUpon>
     </Content>
-    <Content Include="Connected Services\AchievementServiceReference\Assignment5.AchievementServiceReference.DeleteAchievementResponse.datasource">
+    <Content Include="Connected Services\AchievementServiceReference\Assignment5.AchievementServiceReference.GetPlayerAchievementsResponse1.datasource">
       <DependentUpon>Reference.svcmap</DependentUpon>
     </Content>
     <None Include="Connected Services\AchievementServiceReference\configuration91.svcinfo" />

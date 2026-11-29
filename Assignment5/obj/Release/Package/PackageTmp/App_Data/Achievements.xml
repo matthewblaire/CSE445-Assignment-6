@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Achievements>
+  <Achievement>
+    <Id>1</Id>
+    <Name>First Victory</Name>
+    <Description>Win your first match.</Description>
+    <Points>10</Points>
+  </Achievement>
+  <Achievement>
+    <Id>2</Id>
+    <Name>Getting Started</Name>
+    <Description>Play your first match.</Description>
+    <Points>5</Points>
+  </Achievement>
+  <Achievement>
+    <Id>3</Id>
+    <Name>Veteran Player</Name>
+    <Description>Play 100 matches.</Description>
+    <Points>50</Points>
+  </Achievement>
+  <Achievement>
+    <Id>4</Id>
+    <Name>Champion</Name>
+    <Description>Win 10 matches.</Description>
+    <Points>100</Points>
+  </Achievement>
+</Achievements>

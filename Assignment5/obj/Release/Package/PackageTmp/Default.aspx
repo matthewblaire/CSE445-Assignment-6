@@ -13,17 +13,27 @@
 
         <div>
             
-            <asp:Label ID="lblTop" runat="server" Font-Names="Arial" Text="Gaming Portal - Matchmaking" Font-Size="XX-Large"></asp:Label>
+            <asp:Label ID="lblTop" runat="server" Font-Names="Arial" Text="Gaming Portal" Font-Size="XX-Large"></asp:Label>
             <br />
             <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/Member.aspx">Member Page</asp:HyperLink>
 &nbsp;
             <asp:HyperLink ID="HyperLink2" runat="server" NavigateUrl="~/Staff.aspx">Staff Page</asp:HyperLink>
             <br />
-            Gaming portal allows players to find existing game lobbies fast using the Quick Join button. Quick Join is a proof of concept for matchmaking that can be further expanded.
+            Gaming Portal allows users to create a player/member account with their personal information. Once a user has an account, they can use it to create or join
+            game lobbies on the member page. They can also edit their account information on the same page.
             <br />
-            Use the user control below to test the lobby and matchmaking service.<br />
+            Staff can manage user accounts on the Staff page.
+            <br /><br />
+            Click on the link to the member page and create an account to try it out.<br />
             <br />
             <asp:Table ID="Table1" runat="server" CellPadding="5" GridLines="Both">
+                <asp:TableRow>
+                    <asp:TableHeaderCell Wrap="True" ColSpan="4">Application and Components Summary Table</asp:TableHeaderCell>
+   
+                </asp:TableRow>
+                <asp:TableRow>
+                    <asp:TableHeaderCell Wrap="True" ColSpan="4">Percentage of overall contribution: Matthew Blaire: 33%, Nick Ayers: 33%, Rob Breier: 33%</asp:TableHeaderCell>
+                </asp:TableRow>
                 <asp:TableRow>
                     <asp:TableHeaderCell>Provider</asp:TableHeaderCell>
                     <asp:TableHeaderCell>Component</asp:TableHeaderCell>
@@ -33,8 +43,8 @@
                 <asp:TableRow>
                     <asp:TableCell>Matthew Blaire</asp:TableCell>
                     <asp:TableCell>LobbyDisplay.ascx</asp:TableCell>
-                    <asp:TableCell>Reusable data display user control. Displays lobby occupancy.</asp:TableCell>
-                    <asp:TableCell><asp:HyperLink ID="HyperLink4" runat="server" NavigateUrl="~/Default.aspx">TryIt</asp:HyperLink></asp:TableCell>
+                    <asp:TableCell>Reusable data display user control. Displays lobby occupancy and exposes both user and testing functions.</asp:TableCell>
+                    <asp:TableCell><asp:HyperLink ID="HyperLink4" runat="server" NavigateUrl="~/Member.aspx">Member page, Lobbies section</asp:HyperLink></asp:TableCell>
                 </asp:TableRow>
                 <asp:TableRow>
                     <asp:TableCell>Matthew Blaire</asp:TableCell>
@@ -51,9 +61,8 @@
                         List<Lobby> GetAllLobbies_v2(); <br />
                         List<Player> GetAllPlayers(); <br />
                         Lobby QuickJoin(int playerId); <br />
-                        void DeleteAll(); <br />
-                        void PlayerSessionStarted(); <br />
-                        int GetPlayerSessionsSinceLastRestart(); 
+                        void DeleteAll(); 
+
                             
                     </asp:TableCell>
                     <asp:TableCell>Player, lobby, and basic matchmaking management service. <br />Registers a player and gives them an id<br />
@@ -70,107 +79,48 @@
                         Get list of all players on service <br />
                         Find and join the first available lobby <br />
                         Delete all lobbies and players from service (DEBUG) <br />
-                        Called when a new session is started, counts sessions started while service alive <br />
-                        Get sessions started while service alive 
                             </asp:TableCell>
-                    <asp:TableCell><asp:HyperLink ID="HyperLink3" runat="server" NavigateUrl="~/Default.aspx">TryIt</asp:HyperLink></asp:TableCell>
+                    <asp:TableCell><asp:HyperLink ID="HyperLink3" runat="server" NavigateUrl="~/LobbyMatchmakingTryIt.aspx">TryIt</asp:HyperLink></asp:TableCell>
                 </asp:TableRow>
                 <asp:TableRow>
                     <asp:TableCell>Matthew Blaire</asp:TableCell>
                     <asp:TableCell>Global.asax</asp:TableCell>
-                    <asp:TableCell>Session_Start event handler which calls out to GameSessionService to count new user sessions. The "Player Sessions Since Last Restart" value should increase each time this page is loaded by a fresh session (such as incognito)</asp:TableCell>
+                    <asp:TableCell>Application_Start event handler which can optionally clear and/or bootstrap active lobbies and players using GameSessionService. To test this, create some lobbies then restart the web app to see it automatically clear and bootstrap the GamingSessionService.</asp:TableCell>
                     <asp:TableCell><asp:HyperLink ID="HyperLink5" runat="server" NavigateUrl="~/Default.aspx">TryIt</asp:HyperLink></asp:TableCell>
+                </asp:TableRow>
+                <asp:TableRow>
+                    <asp:TableCell>Matthew Blaire</asp:TableCell>
+                    <asp:TableCell>Forms Authentication</asp:TableCell>
+                    <asp:TableCell>Authenticate Member / Staff accounts using Forms Authentication. Automatically redirect
+                        unauthenticated users to Login.aspx and restricts Member.aspx and Staff.aspx to their corresponding account types.
+                    </asp:TableCell>
+                    <asp:TableCell>
+                        <asp:HyperLink ID="HyperLink6" runat="server" NavigateUrl="~/Login.aspx">Login.aspx</asp:HyperLink>
+                        <p></p>
+                        <asp:HyperLink ID="HyperLink7" runat="server" NavigateUrl="~/CreateAccount.aspx">CreateAccount.aspx</asp:HyperLink>
+                        <p></p>
+                        <asp:HyperLink ID="HyperLink8" runat="server" NavigateUrl="~/Member.aspx">Member.aspx</asp:HyperLink>
+                        <p></p>
+                        <asp:HyperLink ID="HyperLink9" runat="server" NavigateUrl="~/Staff.aspx">Staff.aspx</asp:HyperLink>
+                    </asp:TableCell>
+                </asp:TableRow>
+                <asp:TableRow>
+                    <asp:TableCell>Matthew Blaire</asp:TableCell>
+                    <asp:TableCell>XMLStaffRepository.cs</asp:TableCell>
+                    <asp:TableCell>Reads staff credentials from Staff.xml for login, and identifies staff usernames for authorization purposes.</asp:TableCell>
+                    <asp:TableCell><asp:HyperLink ID="HyperLink10" runat="server" NavigateUrl="~/Login.aspx">Login.aspx <p></p> Log in as TA / Cse445!</asp:HyperLink></asp:TableCell>
+                </asp:TableRow>
+                <asp:TableRow>
+                    <asp:TableCell>Matthew Blaire</asp:TableCell>
+                    <asp:TableCell>Session State (Lobby & Matchmaking)</asp:TableCell>
+                    <asp:TableCell>Stores authenticated User's matchmaking player Id and corresponding profile for per-session identity.</asp:TableCell>
+                    <asp:TableCell><asp:HyperLink ID="HyperLink11" runat="server" NavigateUrl="~/Member.aspx">Member.aspx, Lobbies view</asp:HyperLink> <p>Quick Join to automatically join an active lobby or create one if none exist. Refresh to get an updated view of your lobby/status.</p></asp:TableCell>
                 </asp:TableRow>
             </asp:Table>
             <br />
-            <asp:Label ID="Label2" runat="server" Text="Player Sessions Since Last Restart: "></asp:Label> <asp:Label ID="lblPlayerSessions" runat="server" Text="loading..."></asp:Label>
             <br />
-            <br />
-            <uc:LobbyDisplay runat="server"></uc:LobbyDisplay>
         </div>
-        <p>
-            &nbsp;</p>
-
-                    Expanded
-            Lobby Manager testing (from assignment 3)<br />
-            <br />
-&nbsp;&nbsp;&nbsp; Register player<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Registers a player and returns their player ID.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; int RegisterPlayer(string name)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Name:
-            <asp:TextBox ID="TxtRegisterPlayerName" runat="server" Height="16px"></asp:TextBox>
-            <asp:Button ID="btnRegisterPlayer" runat="server" Text="Register Player" OnClick="btnRegisterPlayer_Click" />
-            <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Result:
-            <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-            <asp:Label ID="lblRegisterPlayer" runat="server" Text=""></asp:Label>
-            <br />
-            <br />
-&nbsp;&nbsp;&nbsp; Create Lobby<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Creates a lobby and puts the player in it if they exist. Returns the new lobby ID.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; int CreateLobby(int playerId, string lobbyName)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Player ID:
-            <asp:TextBox ID="TxtCreateLobbyPlayerID" runat="server"></asp:TextBox>
-            <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Lobby Name:
-            <asp:TextBox ID="TxtCreateLobbyLobbyName" runat="server"></asp:TextBox>
-            <asp:Button ID="btnCreateLobby" runat="server" Text="Create Lobby" OnClick="btnCreateLobby_Click" />
-            <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Result:<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-            <asp:Label ID="lblCreateLobby" runat="server" Text=""></asp:Label>
-            <br />
-&nbsp;&nbsp;&nbsp; Join Lobby<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Moves a player into a lobby if there is room and returns whether it worked.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; bool JoinLobby(int playerId, int lobbyId)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Player ID
-            <asp:TextBox ID="TxtJoinLobbyPlayerID" runat="server"></asp:TextBox>
-            <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Lobby ID
-            <asp:TextBox ID="TxtJoinLobbyLobbyID" runat="server"></asp:TextBox>
-            <asp:Button ID="btnJoinLobby" runat="server" Text="Join Lobby" OnClick="btnJoinLobby_Click" />
-            <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Result:<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-            <asp:Label ID="lblJoinLobby" runat="server" Text=""></asp:Label>
-            <br />
-&nbsp;&nbsp;&nbsp; Leave Lobby<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Removes a player from a lobby and returns whether it worked.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; bool LeaveLobby(int playerId, int lobbyId)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Player ID
-            <asp:TextBox ID="TxtLeaveLobbyPlayerID" runat="server"></asp:TextBox>
-            <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Lobby ID
-            <asp:TextBox ID="TxtLeaveLobbyLobbyID" runat="server"></asp:TextBox>
-            <asp:Button ID="btnLeaveLobby" runat="server" Text="Leave Lobby" OnClick="btnLeaveLobby_Click" />
-            <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Result:<br />
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-            <asp:Label ID="lblLeaveLobby" runat="server" Text=""></asp:Label>
-            <br />
-&nbsp;&nbsp;&nbsp; GetAllLobbies<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Returns all the lobby names, IDs, and players. No inputs are needed.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; string GetAllLobbies()<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
-            <asp:Button ID="btnGetAllLobbies" runat="server" Text="Get All Lobbies" OnClick="btnGetAllLobbies_Click" />
-            <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Result:<br />
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-            <asp:Label ID="lblGetAllLobbies" runat="server" Text=""></asp:Label>
-            <br />
-&nbsp;&nbsp;&nbsp; GetPlayerStatus<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Returns which lobby a player is in, or says they are not in a lobby or do not exist.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; string GetPlayerStatus(int playerId)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Player ID 
-            <asp:TextBox ID="txtGetPlayerStatus" runat="server"></asp:TextBox>
-            <asp:Button ID="btnGetPlayerStatus" runat="server" Text="Get Player Status" OnClick="btnGetPlayerStatus_Click" />
-            <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Result: <br />
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-            <asp:Label ID="lblPlayerStatus" runat="server" Text=""></asp:Label>
-            <br />
-            <br />
+       
     </form>
 </body>
 </html>

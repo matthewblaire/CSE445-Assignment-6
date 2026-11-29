@@ -5,3 +5,10 @@ C:\Users\spiro\Documents\School\2026 Fall\CSE 445\A5\Assignment5\GameSessionServ
 C:\Users\spiro\Documents\School\2026 Fall\CSE 445\A5\Assignment5\GameSessionService\obj\Release\GameSessionService.csproj.CoreCompileInputs.cache
 C:\Users\spiro\Documents\School\2026 Fall\CSE 445\A5\Assignment5\GameSessionService\obj\Release\GameSessionService.dll
 C:\Users\spiro\Documents\School\2026 Fall\CSE 445\A5\Assignment5\GameSessionService\obj\Release\GameSessionService.pdb
+C:\Users\spiro\Documents\School\2026 Fall\CSE 445\Assignment6\GameSessionService\bin\GameSessionService.dll.config
+C:\Users\spiro\Documents\School\2026 Fall\CSE 445\Assignment6\GameSessionService\bin\GameSessionService.dll
+C:\Users\spiro\Documents\School\2026 Fall\CSE 445\Assignment6\GameSessionService\bin\GameSessionService.pdb
+C:\Users\spiro\Documents\School\2026 Fall\CSE 445\Assignment6\GameSessionService\obj\Release\GameSessionService.csproj.AssemblyReference.cache
+C:\Users\spiro\Documents\School\2026 Fall\CSE 445\Assignment6\GameSessionService\obj\Release\GameSessionService.csproj.CoreCompileInputs.cache
+C:\Users\spiro\Documents\School\2026 Fall\CSE 445\Assignment6\GameSessionService\obj\Release\GameSessionService.dll
+C:\Users\spiro\Documents\School\2026 Fall\CSE 445\Assignment6\GameSessionService\obj\Release\GameSessionService.pdb
