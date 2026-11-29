@@ -3,7 +3,7 @@
 <Project>
   <PropertyGroup>
     <_PublishTargetUrl>C:\Users\spiro\Documents\School\2026 Fall\CSE 445\A6</_PublishTargetUrl>
-    <History>True|2026-11-29T06:16:47.3784286Z||;True|2026-11-28T21:20:42.6444656-07:00||;</History>
+    <History>True|2026-11-29T06:24:35.3146660Z||;True|2026-11-28T23:16:47.3784286-07:00||;True|2026-11-28T21:20:42.6444656-07:00||;</History>
     <LastFailureDetails />
   </PropertyGroup>
   <ItemGroup>
@@ -32,10 +32,10 @@
       <publishTime>09/10/2013 16:29:20</publishTime>
     </File>
     <File Include="bin/Assignment5.dll">
-      <publishTime>11/28/2026 23:16:46</publishTime>
+      <publishTime>11/28/2026 23:25:13</publishTime>
     </File>
     <File Include="bin/Assignment5.pdb">
-      <publishTime>11/28/2026 23:16:46</publishTime>
+      <publishTime>11/28/2026 23:25:13</publishTime>
     </File>
     <File Include="bin/Hasher.dll">
       <publishTime>11/28/2026 22:27:43</publishTime>

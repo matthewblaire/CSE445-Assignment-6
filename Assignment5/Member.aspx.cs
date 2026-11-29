@@ -53,7 +53,7 @@ namespace Assignment5
             }
 
             // Check for set PlayerId
-            if ((Guid)Session["PlayerId"] == Guid.Empty)
+            if (Session["PlayerID"] == null || (Guid)Session["PlayerId"] == Guid.Empty)
             {
                 Response.Redirect("~/Login.aspx");
                 return;
