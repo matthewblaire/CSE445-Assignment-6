@@ -3,7 +3,7 @@
 <Project>
   <PropertyGroup>
     <_PublishTargetUrl>C:\Users\spiro\Documents\School\2026 Fall\CSE 445\A6</_PublishTargetUrl>
-    <History>True|2026-11-29T04:20:42.6444656Z||;</History>
+    <History>True|2026-11-29T06:16:47.3784286Z||;True|2026-11-28T21:20:42.6444656-07:00||;</History>
     <LastFailureDetails />
   </PropertyGroup>
   <ItemGroup>
@@ -11,19 +11,19 @@
       <publishTime>11/14/2026 19:44:38</publishTime>
     </File>
     <File Include="AchievementService.asmx">
-      <publishTime>11/28/2026 21:00:05</publishTime>
+      <publishTime>11/28/2026 22:27:43</publishTime>
     </File>
     <File Include="App_Data/Achievements.xml">
-      <publishTime>11/28/2026 21:00:05</publishTime>
+      <publishTime>11/28/2026 22:27:43</publishTime>
     </File>
     <File Include="App_Data/Member.xml">
-      <publishTime>11/28/2026 15:54:49</publishTime>
+      <publishTime>11/28/2026 22:42:53</publishTime>
     </File>
     <File Include="App_Data/PlayerAchievements.xml">
-      <publishTime>11/28/2026 21:00:05</publishTime>
+      <publishTime>11/28/2026 22:27:43</publishTime>
     </File>
     <File Include="App_Data/Staff.xml">
-      <publishTime>11/28/2026 06:13:14</publishTime>
+      <publishTime>11/28/2026 22:27:43</publishTime>
     </File>
     <File Include="bin/Antlr3.Runtime.dll">
       <publishTime>09/10/2013 16:29:20</publishTime>
@@ -32,13 +32,13 @@
       <publishTime>09/10/2013 16:29:20</publishTime>
     </File>
     <File Include="bin/Assignment5.dll">
-      <publishTime>11/28/2026 21:20:41</publishTime>
+      <publishTime>11/28/2026 23:16:46</publishTime>
     </File>
     <File Include="bin/Assignment5.pdb">
-      <publishTime>11/28/2026 21:20:41</publishTime>
+      <publishTime>11/28/2026 23:16:46</publishTime>
     </File>
     <File Include="bin/Hasher.dll">
-      <publishTime>11/27/2026 14:52:41</publishTime>
+      <publishTime>11/28/2026 22:27:43</publishTime>
     </File>
     <File Include="bin/Microsoft.AspNet.FriendlyUrls.dll">
       <publishTime>07/30/2013 16:57:30</publishTime>
@@ -218,19 +218,19 @@
       <publishTime>11/14/2026 19:44:38</publishTime>
     </File>
     <File Include="Connected Services/AchievementServiceReference/Assignment5.AchievementServiceReference.AddAchievementResponse1.datasource">
-      <publishTime>11/28/2026 21:15:56</publishTime>
+      <publishTime>11/28/2026 22:27:43</publishTime>
     </File>
     <File Include="Connected Services/AchievementServiceReference/Assignment5.AchievementServiceReference.AwardAchievementResponse1.datasource">
-      <publishTime>11/28/2026 21:15:56</publishTime>
+      <publishTime>11/28/2026 22:27:43</publishTime>
     </File>
     <File Include="Connected Services/AchievementServiceReference/Assignment5.AchievementServiceReference.DeleteAchievementResponse1.datasource">
-      <publishTime>11/28/2026 21:15:56</publishTime>
+      <publishTime>11/28/2026 22:27:43</publishTime>
     </File>
     <File Include="Connected Services/AchievementServiceReference/Assignment5.AchievementServiceReference.GetAllAchievementsResponse1.datasource">
-      <publishTime>11/28/2026 21:15:56</publishTime>
+      <publishTime>11/28/2026 22:27:43</publishTime>
     </File>
     <File Include="Connected Services/AchievementServiceReference/Assignment5.AchievementServiceReference.GetPlayerAchievementsResponse1.datasource">
-      <publishTime>11/28/2026 21:15:56</publishTime>
+      <publishTime>11/28/2026 22:27:43</publishTime>
     </File>
     <File Include="Connected Services/GameSessionServiceReference/Assignment5.GameSessionServiceReference.Lobby.datasource">
       <publishTime>11/23/2026 16:10:38</publishTime>
@@ -341,10 +341,10 @@
       <publishTime>11/14/2026 19:44:38</publishTime>
     </File>
     <File Include="CreateAccount.aspx">
-      <publishTime>11/28/2026 15:49:31</publishTime>
+      <publishTime>11/28/2026 22:33:59</publishTime>
     </File>
     <File Include="Default.aspx">
-      <publishTime>11/28/2026 16:18:36</publishTime>
+      <publishTime>11/28/2026 23:16:23</publishTime>
     </File>
     <File Include="favicon.ico">
       <publishTime>11/14/2026 19:44:38</publishTime>
@@ -353,22 +353,28 @@
       <publishTime>11/14/2026 19:44:38</publishTime>
     </File>
     <File Include="Images/blank-profile-400x400.png">
-      <publishTime>11/27/2026 14:52:41</publishTime>
+      <publishTime>11/28/2026 22:27:43</publishTime>
+    </File>
+    <File Include="imageVerifier.aspx">
+      <publishTime>11/28/2026 22:27:43</publishTime>
     </File>
     <File Include="LobbyDisplay.ascx">
-      <publishTime>11/28/2026 07:09:22</publishTime>
+      <publishTime>11/28/2026 22:27:43</publishTime>
     </File>
     <File Include="LobbyMatchmakingTryIt.aspx">
-      <publishTime>11/28/2026 07:46:33</publishTime>
+      <publishTime>11/28/2026 22:27:43</publishTime>
     </File>
     <File Include="Login.aspx">
-      <publishTime>11/28/2026 06:46:55</publishTime>
+      <publishTime>11/28/2026 22:27:53</publishTime>
     </File>
     <File Include="Member.aspx">
-      <publishTime>11/28/2026 21:00:05</publishTime>
+      <publishTime>11/28/2026 22:41:40</publishTime>
     </File>
     <File Include="PlayerProfileService.svc">
-      <publishTime>11/28/2026 01:11:57</publishTime>
+      <publishTime>11/28/2026 22:27:43</publishTime>
+    </File>
+    <File Include="PlayerProfileServiceTryIt.aspx">
+      <publishTime>11/28/2026 22:27:53</publishTime>
     </File>
     <File Include="Scripts/bootstrap.bundle.js">
       <publishTime>11/14/2026 19:44:44</publishTime>
@@ -491,13 +497,13 @@
       <publishTime>11/14/2026 19:44:47</publishTime>
     </File>
     <File Include="Staff.aspx">
-      <publishTime>11/28/2026 21:00:05</publishTime>
+      <publishTime>11/28/2026 22:27:43</publishTime>
     </File>
     <File Include="ViewSwitcher.ascx">
       <publishTime>11/14/2026 19:44:47</publishTime>
     </File>
     <File Include="Web.config">
-      <publishTime>11/28/2026 21:28:55</publishTime>
+      <publishTime>11/28/2026 22:27:43</publishTime>
     </File>
   </ItemGroup>
 </Project>

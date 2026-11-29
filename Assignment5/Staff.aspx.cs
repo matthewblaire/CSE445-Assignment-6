@@ -55,6 +55,7 @@ namespace Assignment5
         {
             FormsAuthentication.SignOut();
             FormsAuthentication.RedirectToLoginPage();
+            Session.RemoveAll();
         }
 
         protected void btnDashboard_Click(object sender, EventArgs e)
