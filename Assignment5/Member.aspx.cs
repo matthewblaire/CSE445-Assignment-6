@@ -47,15 +47,14 @@ namespace Assignment5
         // By Nick and Matthew
         protected void Page_Load(object sender, EventArgs e)
         {
-            if (!EnsureNotStaff())
+            if (!User.Identity.IsAuthenticated)
             {
+                FormsAuthentication.RedirectToLoginPage();
                 return;
             }
 
-            // Check for set PlayerId
-            if (Session["PlayerID"] == null || (Guid)Session["PlayerId"] == Guid.Empty)
+            if (!EnsureNotStaff())
             {
-                Response.Redirect("~/Login.aspx");
                 return;
             }
 
@@ -72,11 +71,14 @@ namespace Assignment5
             // Make sure profile actually exists
             if (userProfile == null)
             {
-                Response.StatusCode = 403;
-                Response.StatusDescription = "Please log in.";
-                Response.End();
+                // Since EnsureNotStaff() would exit early, reaching this point actually means
+                // that the user's account is not staff OR player. Probably be a stale login.
+                // Therefore, sign them out before sending to log in page
+                FormsAuthentication.SignOut();
+                FormsAuthentication.RedirectToLoginPage();
                 return;
             }
+            Session["PlayerId"] = userProfile.PlayerId;
             LoadProfileInfo(userProfile);
         }
 

@@ -146,14 +146,25 @@ namespace Assignment5
         {
             GameSessionServiceClient client = new GameSessionServiceClient();
             int playerId = GetCurrentPlayerId();
-            int activeLobby = client.GetPlayer(playerId).activeLobby;
-            var lobby = client.GetLobby(activeLobby);
-            client.Close();
-            if (lobby != null)
+            if (playerId != -1)
             {
-                Session["CurrentLobbyId"] = lobby.id;
+                var player = client.GetPlayer(playerId);
+                if (player != null)
+                {
+                    int activeLobby = player.activeLobby;
+                    var lobby = client.GetLobby(activeLobby);
+                    client.Close();
+                    if (lobby != null)
+                    {
+                        Session["CurrentLobbyId"] = lobby.id;
+                    }
+                    ShowLobby(lobby);
+                }
             }
-            ShowLobby(lobby);
+            else
+            {
+                ShowError("Please sign out and sign back in.");
+            }
         }
 
         

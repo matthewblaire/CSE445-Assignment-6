@@ -3,7 +3,7 @@
 <Project>
   <PropertyGroup>
     <_PublishTargetUrl>C:\Users\spiro\Documents\School\2026 Fall\CSE 445\A6</_PublishTargetUrl>
-    <History>True|2026-11-29T06:24:35.3146660Z||;True|2026-11-28T23:16:47.3784286-07:00||;True|2026-11-28T21:20:42.6444656-07:00||;</History>
+    <History>True|2026-11-29T20:52:21.3357956Z||;True|2026-11-29T13:43:05.4024651-07:00||;True|2026-11-29T13:42:55.1488906-07:00||;True|2026-11-29T13:34:50.2671557-07:00||;True|2026-11-29T13:24:11.5042273-07:00||;True|2026-11-28T23:24:35.3146660-07:00||;True|2026-11-28T23:16:47.3784286-07:00||;True|2026-11-28T21:20:42.6444656-07:00||;</History>
     <LastFailureDetails />
   </PropertyGroup>
   <ItemGroup>
@@ -17,7 +17,7 @@
       <publishTime>11/28/2026 22:27:43</publishTime>
     </File>
     <File Include="App_Data/Member.xml">
-      <publishTime>11/28/2026 22:42:53</publishTime>
+      <publishTime>11/29/2026 13:42:46</publishTime>
     </File>
     <File Include="App_Data/PlayerAchievements.xml">
       <publishTime>11/28/2026 22:27:43</publishTime>
@@ -32,10 +32,10 @@
       <publishTime>09/10/2013 16:29:20</publishTime>
     </File>
     <File Include="bin/Assignment5.dll">
-      <publishTime>11/28/2026 23:25:13</publishTime>
+      <publishTime>11/29/2026 14:14:21</publishTime>
     </File>
     <File Include="bin/Assignment5.pdb">
-      <publishTime>11/28/2026 23:25:13</publishTime>
+      <publishTime>11/29/2026 14:14:21</publishTime>
     </File>
     <File Include="bin/Hasher.dll">
       <publishTime>11/28/2026 22:27:43</publishTime>
@@ -344,7 +344,7 @@
       <publishTime>11/28/2026 22:33:59</publishTime>
     </File>
     <File Include="Default.aspx">
-      <publishTime>11/28/2026 23:16:23</publishTime>
+      <publishTime>11/29/2026 14:14:07</publishTime>
     </File>
     <File Include="favicon.ico">
       <publishTime>11/14/2026 19:44:38</publishTime>

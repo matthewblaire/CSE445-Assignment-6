@@ -50,9 +50,13 @@
             Gaming Portal allows users to create a player/member account with their personal information. Once a user has an account, they can use it to create or join
             game lobbies on the member page. They can also edit their account information on the same page.
             <br />
-            Staff can manage user accounts on the Staff page.
+           Staff can manage user accounts on the Staff page.
+            <br />
+            <br />
+            Note: Staff accounts can only access the Staff page and cannot access the Member page. The "TA : Cse445!" account is a Staff account. <br />
+            To test the Member page content, you will need to log out of the TA account and create a Member/Player account with a unique username. 
             <br /><br />
-            Click on the link to the member page and create an account to try it out.<br />
+            Click on the link to the member page and create an account to try it out..<br />
             <br />
             <asp:Table ID="Table1" runat="server" CellPadding="5" GridLines="Both">
                 <asp:TableRow>

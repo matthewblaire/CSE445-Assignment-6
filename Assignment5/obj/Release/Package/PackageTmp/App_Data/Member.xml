@@ -28,4 +28,18 @@
     <Role>Member</Role>
     <Status>Active</Status>
   </Member>
+  <Member>
+    <PlayerId>eb2268d4-2021-436c-a7e3-a7199046fe4e</PlayerId>
+    <FirstName>test</FirstName>
+    <LastName>test</LastName>
+    <Username>test</Username>
+    <PasswordHash>9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08</PasswordHash>
+    <Email>test@test.com</Email>
+    <AvatarUrl></AvatarUrl>
+    <FavoriteGames></FavoriteGames>
+    <RegisterDate>2026-11-29 13:42:15</RegisterDate>
+    <Bio>test</Bio>
+    <Role>Member</Role>
+    <Status>Active</Status>
+  </Member>
 </Members>
