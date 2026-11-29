@@ -105,17 +105,42 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="About.aspx" />
+    <Content Include="AchievementService.asmx" />
+    <Content Include="App_Data\Achievements.xml" />
     <Content Include="App_Data\Member.xml" />
+    <Content Include="App_Data\PlayerAchievements.xml" />
     <Content Include="App_Data\Staff.xml" />
+    <None Include="Connected Services\AchievementServiceReference\AchievementService.disco" />
+    <Content Include="Connected Services\AchievementServiceReference\Assignment5.AchievementServiceReference.AwardAchievementResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Connected Services\AchievementServiceReference\Assignment5.AchievementServiceReference.GetAllAchievementsResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Connected Services\AchievementServiceReference\Assignment5.AchievementServiceReference.GetPlayerAchievementsResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Connected Services\AchievementServiceReference\Assignment5.AchievementServiceReference.AddAchievementResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Connected Services\AchievementServiceReference\Assignment5.AchievementServiceReference.DeleteAchievementResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <None Include="Connected Services\AchievementServiceReference\configuration91.svcinfo" />
+    <None Include="Connected Services\AchievementServiceReference\configuration.svcinfo" />
+    <None Include="Connected Services\AchievementServiceReference\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
     <Content Include="Connected Services\GameSessionServiceReference\Assignment5.GameSessionServiceReference.Lobby.datasource">
       <DependentUpon>Reference.svcmap</DependentUpon>
     </Content>
     <Content Include="Connected Services\GameSessionServiceReference\Assignment5.GameSessionServiceReference.Player.datasource">
       <DependentUpon>Reference.svcmap</DependentUpon>
     </Content>
+    <None Include="Connected Services\AchievementServiceReference\AchievementService.wsdl" />
     <None Include="Connected Services\GameSessionServiceReference\GameSessionService1.disco" />
     <Content Include="Images\blank-profile-400x400.png" />
-    <Content Include="imageVerifier.aspx" />
     <Content Include="LobbyDisplay.ascx" />
     <None Include="Connected Services\GameSessionServiceReference\configuration91.svcinfo" />
     <None Include="Connected Services\GameSessionServiceReference\configuration.svcinfo" />
@@ -220,6 +245,10 @@
     <Content Include="Bundle.config" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AchievementService.asmx.cs">
+      <DependentUpon>AchievementService.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
     <Compile Include="App_Start\BundleConfig.cs" />
     <Compile Include="About.aspx.cs">
       <DependentUpon>About.aspx</DependentUpon>
@@ -229,6 +258,12 @@
       <DependentUpon>About.aspx</DependentUpon>
     </Compile>
     <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="Achievement.cs" />
+    <Compile Include="Connected Services\AchievementServiceReference\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
     <Compile Include="Connected Services\GameSessionServiceReference\Reference.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
@@ -250,13 +285,6 @@
     </Compile>
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
-    </Compile>
-    <Compile Include="imageVerifier.aspx.cs">
-      <DependentUpon>imageVerifier.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-    </Compile>
-    <Compile Include="imageVerifier.aspx.designer.cs">
-      <DependentUpon>imageVerifier.aspx</DependentUpon>
     </Compile>
     <Compile Include="IPlayerProfileService.cs" />
     <Compile Include="CreateAccount.aspx.cs">
@@ -330,6 +358,7 @@
     <WCFMetadata Include="Connected Services\" />
   </ItemGroup>
   <ItemGroup>
+    <WCFMetadataStorage Include="Connected Services\AchievementServiceReference\" />
     <WCFMetadataStorage Include="Connected Services\GameSessionServiceReference\" />
   </ItemGroup>
   <PropertyGroup>

@@ -42,6 +42,15 @@ namespace Assignment5
         protected global::System.Web.UI.WebControls.Button Button_EditProfile;
 
         /// <summary>
+        /// Button_Achievements control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Button Button_Achievements;
+
+        /// <summary>
         /// Button_Settings control.
         /// </summary>
         /// <remarks>
@@ -121,6 +130,24 @@ namespace Assignment5
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.View View_Lobbies;
+
+        /// <summary>
+        /// View_Achievements control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.View View_Achievements;
+
+        /// <summary>
+        /// Label_Achievements control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label Label_Achievements;
 
         /// <summary>
         /// View_Settings control.

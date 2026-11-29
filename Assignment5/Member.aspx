@@ -109,6 +109,8 @@
                 <br />
                 <asp:Button ID="Button_EditProfile" runat="server" Text="Edit Profile" CssClass="Nav_Btn" OnClick="Button_EditProfile_Click"/>
                 <br />
+                 <asp:Button ID="Button_Achievements" runat="server" Text="Achievements" CssClass="Nav_Btn" OnClick =" Button_Achievements_Click"/>
+                <br />
                 <asp:Button ID="Button_Settings" runat="server" Text="Settings" CssClass="Nav_Btn" OnClick="Button_Settings_Click"/>
             </div>
 
@@ -166,6 +168,16 @@
                         <div class="Lobbies">
                             <!-- Matthew Blaire: Lobby Display -->
                             <uc:LobbyDisplay runat="server"></uc:LobbyDisplay>
+                        </div>
+                    </asp:View>
+
+                    <!-- Achievements View -->
+                    <asp:View ID="View_Achievements" runat="server">
+                        <div class="Achievements">
+                            <h2>My Achievements</h2>
+                            <p>View the achievements you have earned.</p>
+
+                            <asp:Label ID="Label_Achievements" runat="server"></asp:Label>
                         </div>
                     </asp:View>
 

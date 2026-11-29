@@ -39,5 +39,46 @@ namespace Assignment5
         {
             return GetPasswordHashForUsername(username) != null;
         }
+
+        public static bool CreateStaffAccount(string username, string passwordHash)
+        {
+            if (string.IsNullOrWhiteSpace(username) ||
+                string.IsNullOrWhiteSpace(passwordHash))
+            {
+                return false;
+            }
+
+            if (UsernameIsStaff(username))
+            {
+                return false;
+            }
+
+            XDocument document = XDocument.Load(FilePath);
+
+            XElement newStaff = new XElement("Staff",
+                new XElement("Username", username),
+                new XElement("PasswordHash", passwordHash)
+            );
+
+            document.Root.Add(newStaff);
+            document.Save(FilePath);
+
+            return true;
+        }
+
+        public static List<string> GetAllStaffUsernames()
+        {
+            if (!File.Exists(FilePath))
+            {
+                throw new FileNotFoundException("Staff.xml is not present.", FilePath);
+            }
+
+            XDocument document = XDocument.Load(FilePath);
+
+            return document.Root.Elements("Staff")
+                .Select(staff => (string)staff.Element("Username"))
+                .Where(username => !string.IsNullOrWhiteSpace(username))
+                .ToList();
+        }
     }
 }
