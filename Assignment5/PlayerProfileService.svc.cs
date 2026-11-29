@@ -20,6 +20,7 @@ namespace Assignment6
         IEnumerable<Player> GetAllPlayers();
         bool DeleteById(Guid playerId);
         bool DeleteByUsername(string username);
+        bool UpdatePassword(Guid playerId, string passwordHash);
         Player Update(Player player);
         bool EmailExists(string email);
         bool UsernameExists(string username);
@@ -262,6 +263,17 @@ namespace Assignment6
             }
             return false;
         }
+
+        public bool UpdatePassword(Guid playerId, string passwordHash)
+        {
+            if (playerList[playerId] != null)
+            {
+                playerList[playerId].PasswordHash = passwordHash;
+                Save();
+                return true;
+            }
+            return false;
+        }
     }
 
     /// <summary>
@@ -363,14 +375,25 @@ namespace Assignment6
             Player player = playerRepo.GetById(request.PlayerId);
             if (player == null) return null;
 
-            player.FavoriteGames = request.FavoriteGames;
-            player.AvatarUrl = request.AvatarUrl;
-            player.Bio = request.Bio;
+            if (request.FavoriteGames != null)
+                player.FavoriteGames = request.FavoriteGames;
 
-            if(!string.IsNullOrEmpty(request.Role))
+            if (request.AvatarUrl != null)
+                player.AvatarUrl = request.AvatarUrl;
+
+            if (request.Bio != null)
+                player.Bio = request.Bio;
+
+            if (request.FirstName != null)
+                player.FirstName = request.FirstName;
+
+            if (request.LastName != null)
+                player.LastName = request.LastName;
+
+            if (request.Role != null)
                 player.Role = request.Role;
 
-            if(!string.IsNullOrEmpty(request.Status))
+            if (request.Status != null)
                 player.Status = request.Status;
 
             playerRepo.Update(player);
@@ -472,6 +495,16 @@ namespace Assignment6
         {
             Player player = playerRepo.GetByUsername(username);
             return player == null ? null : new PlayerProfile(player);
+        }
+
+        public bool UpdatePasswordById(string playerId, string oldPasswordHash, string newPasswordHash)
+        {
+            if (VerifyPassById(playerId, oldPasswordHash))
+            {
+                playerRepo.UpdatePassword(Guid.Parse(playerId), newPasswordHash);
+                return true;
+            }
+            return false;
         }
     }
 }

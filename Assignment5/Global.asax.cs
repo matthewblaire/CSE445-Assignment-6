@@ -1,6 +1,4 @@
-﻿using Assignment5.GameSessionServiceReference;
-using Hasher;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Web;
@@ -8,6 +6,9 @@ using System.Web.Optimization;
 using System.Web.Routing;
 using System.Web.Security;
 using System.Web.SessionState;
+using Assignment5.GameSessionServiceReference;
+using Assignment6;
+using Hasher;
 
 namespace Assignment5
 {
@@ -57,8 +58,46 @@ namespace Assignment5
              
         }
 
-  
+        /// <summary>
+        /// Runs on Session Start
+        /// This task was overlapped and I was assigned this for the Global.asax
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
+        void Session_Start(object sender, EventArgs e)
+        {
+            // Initialize session states
+            Session["PlayerId"] = Guid.Empty;
 
+            if (User.Identity.IsAuthenticated)
+            {
+                var profile = new PlayerProfileService().GetPlayerProfileByUsername(User.Identity.Name);
+                if (profile != null)
+                    Session["PlayerId"] = profile.PlayerId;
+            }
 
+            lock (Application)
+            { 
+                // If we have a null session count, initialize to 0
+                if (Application["SessionCount"] == null)
+                    Application["SessionCount"] = 0;
+
+                // Increment session count
+                Application["SessionCount"] = (int)Application["SessionCount"] + 1;
+            }
+        }
+
+        /// <summary>
+        /// Runs on Session End
+        /// This task was overlapped and I was assigned this for the Global.asax
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
+        void Session_End(object sender, EventArgs e)
+        {
+            // If we have a count, decrement it
+            if (Application["SessionCount"] != null)
+                Application["SessionCount"] = (int)Application["SessionCount"] - 1;
+        }
     }
 }

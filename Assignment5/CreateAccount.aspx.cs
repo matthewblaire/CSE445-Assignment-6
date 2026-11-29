@@ -35,6 +35,8 @@ namespace Assignment5
             string password = txtPassword.Text.Trim();
             string email = txtEmail.Text.Trim();
             string captchaResponse = txtCaptcha.Text.Trim();
+            string first = TextBox_FirstName.Text.Trim();
+            string last = TextBox_LastName.Text.Trim();
 
             if (username.Length == 0 || password.Length == 0 || email.Length == 0)
             {
@@ -76,6 +78,9 @@ namespace Assignment5
             request.Username = username;
             request.Password = PasswordHasher.GetHash(password);
             request.Email = email;
+            request.Bio = TextBox_Bio.Text;
+            request.FirstName = first;
+            request.LastName = last;
 
             CreatePlayerProfileResponse response = playerService.CreatePlayer(request);
 
