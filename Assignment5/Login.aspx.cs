@@ -39,7 +39,7 @@ namespace Assignment5
             string storedHash = XMLStaffRepository.GetPasswordHashForUsername(username);
 
             bool validLogin = false;
-
+            PlayerProfile profile = null;
             if (storedHash != null)
             {
                 // this is a staff account
@@ -50,7 +50,7 @@ namespace Assignment5
                 // check if this is a valid player account
                 var playerService = new PlayerProfileService();
 
-                var profile = playerService.GetPlayerProfileByUsername(username);
+                profile = playerService.GetPlayerProfileByUsername(username);
 
                 if (profile != null) 
                 { 
@@ -67,6 +67,10 @@ namespace Assignment5
                 lblError.Text = "Invalid username or password.";
                 return;
             }
+
+            // Set session state player ID
+            if (profile != null)
+                Session["PlayerId"] = profile.PlayerId;
 
             // Redirect the user back to whichever page bounced them here
             

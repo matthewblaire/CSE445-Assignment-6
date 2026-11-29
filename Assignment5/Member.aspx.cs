@@ -6,6 +6,7 @@ using System.Web;
 using System.Web.Security;
 using System.Web.UI;
 using System.Web.UI.WebControls;
+using Hasher;
 
 namespace Assignment5
 {
@@ -25,12 +26,31 @@ namespace Assignment5
             }
             return true;
         }
+        void LoadProfileInfo(PlayerProfile profile)
+        {
+            ProfileImage.ImageUrl = "~/Images/blank-profile-400x400.png";
+            Label_Profile_JoinDate.Text = profile.RegisterDate.ToShortDateString();
+            Label_Profile_Username.Text = profile.Username;
+            Label_Profile_AccountRole.Text = profile.Role;
+            Label_Profile_AccountStatus.Text = profile.Status;
+            Label_Profile_FirstName.Text = profile.FirstName;
+            Label_Profile_LastName.Text = profile.LastName;
+            Label_Profile_Email.Text = profile.Email;
+            Label_Profile_Bio.Text = profile.Bio;
+        }
 
         // By Nick and Matthew
         protected void Page_Load(object sender, EventArgs e)
         {
             if (!EnsureNotStaff())
             {
+                return;
+            }
+
+            // Check for set PlayerId
+            if ((Guid)Session["PlayerId"] == Guid.Empty)
+            {
+                Response.Redirect("~/Login.aspx");
                 return;
             }
 
@@ -52,12 +72,7 @@ namespace Assignment5
                 Response.End();
                 return;
             }
-
-            ProfileImage.ImageUrl = "~/Images/blank-profile-400x400.png";
-            Label_Profile_JoinDate.Text = "1/1/26";
-            Label_Profile_Username.Text = userProfile.Username;
-
-            
+            LoadProfileInfo(userProfile);
         }
 
         protected void Button_EditProfile_Click(object sender, EventArgs e)
@@ -73,6 +88,82 @@ namespace Assignment5
         protected void Button_Settings_Click(object sender, EventArgs e)
         {
             MultiView_Content.SetActiveView(View_Settings);
+        }
+        protected void Button_EditPersonalDetails_Click(object sender, EventArgs e)
+        {
+            //Disable Edit Button
+            Button_EditPersonalDetails.Enabled = false;
+
+            // Enable Save Button
+            Button_SavePersonalDetails.Visible = true;
+            Button_SavePersonalDetails.Enabled = true;
+
+            // Show Textboxes & Autofill details
+            TextBox_FirstName.Visible = true;
+            TextBox_LastName.Visible = true;
+            TextBox_FirstName.Text = Label_Profile_FirstName.Text;
+            TextBox_LastName.Text = Label_Profile_LastName.Text;
+
+            //Hide Details
+            Label_Profile_LastName.Visible = false;
+            Label_Profile_FirstName.Visible = false;
+        }
+
+        protected void Button_SavePersonalDetails_Click(object sender, EventArgs e)
+        {
+            PlayerProfileService playerSvc = new PlayerProfileService();
+            UpdatePlayerProfileRequest request = new UpdatePlayerProfileRequest();
+            request.FirstName = TextBox_FirstName.Text;
+            request.LastName = TextBox_LastName.Text;
+            request.PlayerId = (Guid)Session["PlayerId"];
+
+            // Dont change these items
+            request.Bio = null;
+            request.AvatarUrl = null;
+            request.Role = null;
+            request.Status = null;
+
+            playerSvc.UpdatePlayerProfile(request);
+            //Enable Edit Button
+            Button_EditPersonalDetails.Enabled = true;
+
+            // Enable Save Button
+            Button_SavePersonalDetails.Visible = false;
+            Button_SavePersonalDetails.Enabled = false;
+
+            // Set new information
+            Label_Profile_FirstName.Text = TextBox_FirstName.Text;
+            Label_Profile_LastName.Text = TextBox_LastName.Text;
+
+            //Show Details
+            Label_Profile_LastName.Visible = true;
+            Label_Profile_FirstName.Visible = true;
+
+            // Hide Textboxes
+            TextBox_FirstName.Visible = false;
+            TextBox_LastName.Visible = false;
+        }
+
+        protected void Button_ChangePassword_Click(object sender, EventArgs e)
+        {
+            if (!string.IsNullOrEmpty(TextBox_CurrentPassword.Text) && !string.IsNullOrEmpty(TextBox_NewPassword.Text))
+            { 
+                PlayerProfileService svc = new PlayerProfileService();
+                bool success = svc.UpdatePasswordById(((Guid)Session["PlayerId"]).ToString(), 
+                    Hasher.PasswordHasher.GetHash(TextBox_CurrentPassword.Text), 
+                    Hasher.PasswordHasher.GetHash(TextBox_NewPassword.Text));
+
+                if (!success)
+                {
+                    Label_PassChangeError.Visible = true;
+                    Label_PassChangeError.Text = "Error: Please check your password details and try again!";
+                }
+                else
+                {
+                    Label_PassChangeError.Visible = true;
+                    Label_PassChangeError.Text = "Password successfully changed!";
+                }
+            }
         }
     }
 }

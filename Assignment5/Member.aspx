@@ -33,7 +33,7 @@
             background-color: #EEEEEE;
         }
         .sidebar {
-            width: 100px;
+            width: 150px;
             height: 500px;
             flex-shrink: 0;
             flex-direction: column;
@@ -54,7 +54,7 @@
             color: white;
         }
 
-        .profile {
+        .profile  {
             width: 700px;
             height: 200px;
             background-color: #FFFFFF;
@@ -68,6 +68,20 @@
             margin-bottom: 20px;
         }
 
+        .account-settings {
+            width: 700px;
+            height: 200px;
+            background-color: #FFFFFF;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            padding-top: 20px;
+            padding-left: 20px;
+            padding-right: 20px;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+            margin-top:20px;
+        }
         .avatar {
             width: 100px;
             height: 100px;
@@ -107,16 +121,16 @@
             <div class ="sidebar">
                 <asp:Button ID="Button_Lobbies" runat="server" Text="Lobbies" CssClass="Nav_Btn" OnClick="Button_Lobbies_Click"/>
                 <br />
-                <asp:Button ID="Button_EditProfile" runat="server" Text="Edit Profile" CssClass="Nav_Btn" OnClick="Button_EditProfile_Click"/>
+                <asp:Button ID="Button_EditProfile" runat="server" Text="Profile" CssClass="Nav_Btn" OnClick="Button_EditProfile_Click"/>
                 <br />
-                <asp:Button ID="Button_Settings" runat="server" Text="Settings" CssClass="Nav_Btn" OnClick="Button_Settings_Click"/>
+                <asp:Button ID="Button_Settings" runat="server" Text="Account Settings" CssClass="Nav_Btn" OnClick="Button_Settings_Click"/>
             </div>
 
             <!-- Multi-View Content -->
             <div class ="content">
                 <asp:MultiView ID="MultiView_Content" runat="server">
 
-                    <!-- Edit Profile View -->
+                   <!-- Edit Profile View -->
                     <asp:View ID="View_EditProfile" runat="server">
                         <div class="EditProfile">
                             <div class="profile">
@@ -129,38 +143,58 @@
                                         <td>Joined On <asp:Label ID="Label_Profile_JoinDate" runat="server" Text=""></asp:Label></td>
                                     </tr>
                                     <tr>
-                                        <td><asp:Label ID="Label_Profile_AccountStatus" runat="server" Text="Active"></asp:Label></td>
+                                        <td><asp:Label ID="Label_Profile_AccountStatus" runat="server"></asp:Label></td>
                                     </tr>
                                     <tr>
-                                        <td><asp:Label ID="Label_Profile_AccountRole" runat="server" Text="Member"></asp:Label></td>
+                                        <td><asp:Label ID="Label_Profile_AccountRole" runat="server"></asp:Label></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            Bio: <asp:Label ID="Label_Profile_Bio" runat="server"></asp:Label>
+                                        </td>
                                     </tr>
                                 </table>
                             </div>
+                            <asp:ScriptManager ID="ScriptManager1" runat="server" />
+                            <asp:UpdatePanel ID="UpdatePanel1" runat="server">
+                                <ContentTemplate> 
+                                    <div class="profile">
+                                         <div class="PersonalDetails">
+                                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                                <h3>Personal Details</h3>
+                                                <asp:Button ID="Button_EditPersonalDetails" runat="server" Text="Edit" CssClass="Nav_Btn" OnClick="Button_EditPersonalDetails_Click"/>
+                                            </div>
+                                             <hr />
+                                             <table style="width: 100%;">
+                                                <tr>
+                                                    <td class="auto-style1">First Name:</td>
+                                                    <td>
+                                                        <asp:Label ID="Label_Profile_FirstName" runat="server"></asp:Label>
+                                                         <asp:TextBox ID="TextBox_FirstName" runat="server" Visible="false"></asp:TextBox>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="auto-style1">Last Name:</td>
+                                                    <td>
+                                                        <asp:Label ID="Label_Profile_LastName" runat="server"></asp:Label>
+                                                         <asp:TextBox ID="TextBox_LastName" runat="server" Visible="false"></asp:TextBox>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="auto-style1">Email Address:</td>
+                                                    <td>
+                                                        <asp:Label ID="Label_Profile_Email" runat="server"></asp:Label>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                            <asp:Button ID="Button_SavePersonalDetails" runat="server" Text="Save" CssClass="Nav_Btn" OnClick="Button_SavePersonalDetails_Click" Visible="false"/>
+                                         </div>
+                                     </div>
+                                </ContentTemplate>
+                            </asp:UpdatePanel>
                             
-                             <div class="profile">
-                                 <div class="PersonalDetails">
-                                     <h3>Personal Details</h3>
-                                     <hr />
-                                     <table style="width: 100%;">
-                                        <tr>
-                                            <td class="auto-style1">First Name:</td>
-                                            <td>&nbsp;</td>
-                                        </tr>
-                                        <tr>
-                                            <td class="auto-style1">Last Name:</td>
-                                            <td>&nbsp;</td>
-                                        </tr>
-                                        <tr>
-                                            <td class="auto-style1">Email Address:</td>
-                                            <td>&nbsp;</td>
-                                        </tr>
-                                    </table>
-                                 </div>
-                                 
-                             </div>
                         </div>
                     </asp:View>
-
                     <!-- Lobbies View -->
                     <asp:View ID="View_Lobbies" runat="server">
                         <div class="Lobbies">
@@ -169,11 +203,35 @@
                         </div>
                     </asp:View>
 
-                    <!-- Settings View (optional) -->
+                    <!-- Account Settings View -->
                                         <!-- Lobbies View -->
                     <asp:View ID="View_Settings" runat="server">
-                        <div class="Settings">
-
+                        <div class="account-settings">
+                             <div class="Security">
+                               <div style="display: flex; justify-content: space-between; align-items: center;">
+                                   <h3>Security</h3>   
+                               </div>
+                                <hr />
+                                 <h4>Change Password</h4>
+                                <table>
+                                    <tr>
+                                        <td>Current Password: </td>
+                                        <td><asp:TextBox ID="TextBox_CurrentPassword" runat="server"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td>New Password: </td>
+                                        <td><asp:TextBox ID="TextBox_NewPassword" runat="server"></asp:TextBox></td>
+                                    </tr>
+                               </table>
+                                <table style="width: 100%;">
+                                     <tr>
+                                         <td><asp:Label ID="Label_PassChangeError" runat="server" Visible="False"></asp:Label></td>
+                                     </tr>
+                                     <tr>
+                                         <td><asp:Button ID="Button_ChangePassword" runat="server" Text="Submit" OnClick="Button_ChangePassword_Click" /></td>
+                                     </tr>
+                                 </table>
+                            </div>
                         </div>
                     </asp:View>
                 </asp:MultiView>

@@ -19,3 +19,10 @@ C:\Users\spiro\Documents\School\2026 Fall\CSE 445\Assignment6\GameSessionService
 C:\Users\spiro\Documents\School\2026 Fall\CSE 445\Assignment6\GameSessionService\obj\Debug\GameSessionService.csproj.CoreCompileInputs.cache
 C:\Users\spiro\Documents\School\2026 Fall\CSE 445\Assignment6\GameSessionService\obj\Debug\GameSessionService.dll
 C:\Users\spiro\Documents\School\2026 Fall\CSE 445\Assignment6\GameSessionService\obj\Debug\GameSessionService.pdb
+C:\Users\Nick\Desktop\Assignment6Updated\CSE445-Assignment-6\GameSessionService\bin\GameSessionService.dll.config
+C:\Users\Nick\Desktop\Assignment6Updated\CSE445-Assignment-6\GameSessionService\bin\GameSessionService.dll
+C:\Users\Nick\Desktop\Assignment6Updated\CSE445-Assignment-6\GameSessionService\bin\GameSessionService.pdb
+C:\Users\Nick\Desktop\Assignment6Updated\CSE445-Assignment-6\GameSessionService\obj\Debug\GameSessionService.csproj.AssemblyReference.cache
+C:\Users\Nick\Desktop\Assignment6Updated\CSE445-Assignment-6\GameSessionService\obj\Debug\GameSessionService.csproj.CoreCompileInputs.cache
+C:\Users\Nick\Desktop\Assignment6Updated\CSE445-Assignment-6\GameSessionService\obj\Debug\GameSessionService.dll
+C:\Users\Nick\Desktop\Assignment6Updated\CSE445-Assignment-6\GameSessionService\obj\Debug\GameSessionService.pdb

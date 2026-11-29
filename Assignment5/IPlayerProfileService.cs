@@ -36,6 +36,9 @@ namespace Assignment6
         bool VerifyPassByUsername(string username, string passwordHash);
 
         [OperationContract]
+        bool UpdatePasswordById(string playerId, string oldPasswordHash, string newPasswordHash);
+
+        [OperationContract]
         List<PlayerProfile> GetAllPlayerProfiles();
     }
 
@@ -62,10 +65,11 @@ namespace Assignment6
         [DataMember] public Guid PlayerId { get; set; }
         [DataMember] public string AvatarUrl { get; set; }
         [DataMember] public string[] FavoriteGames { get; set; }
+        [DataMember] public string FirstName { get; set; }
+        [DataMember] public string LastName { get; set; }
         [DataMember] public string Bio { get; set; }
         [DataMember] public string Role { get; set; }
         [DataMember] public string Status { get; set; }
-
     }
 
     [DataContract]
